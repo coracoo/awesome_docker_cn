@@ -370,6 +370,7 @@ QQ交流2群：938231761（无需密码）
 | Bark | 消息通知 | 苹果专用的消息推送服务 | [项目地址](https://github.com/Finb/Bark) | [教程地址](https://post.smzdm.com/p/an9wn4d2/) | APP |
 | Gotify | 消息通知 | 安卓专用的消息推送服务 | [项目地址](https://github.com/gotify/website) | [教程地址](https://post.smzdm.com/p/an9wn4d2/) | APP |
 | Heimdallr | 消息通知 | 支持根据不同消息来源，不同消息目的进行消息推送的聚合消息推送平台，支持10+消息推送方式 | [项目地址](https://github.com/LeslieLeung/heimdallr) | [教程地址](https://post.smzdm.com/p/awoer49g/) | 无头服务器部署 |
+| WeChatNotify | 消息通知 | 把群晖等 NAS 的通知实时转发到企业微信、钉钉、飞书、Telegram、Bark、PushDeer、Server酱等多通道的轻量 HTTP 服务 | [项目地址](https://github.com/ispace-top/WeChatNotify) | [教程地址](https://github.com/ispace-top/WeChatNotify#readme) | Docker |
 |  |
 
 
